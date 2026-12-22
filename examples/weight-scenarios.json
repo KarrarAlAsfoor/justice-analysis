@@ -1,0 +1,5 @@
+{
+  "equal_priority": {"accountability": 1, "peace": 1},
+  "accountability_priority": {"accountability": 4, "peace": 1},
+  "peace_priority": {"accountability": 1, "peace": 4}
+}

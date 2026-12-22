@@ -11,10 +11,13 @@ Python 3.10+, no runtime dependencies. From the repository directory:
 ```sh
 python -m justice_analysis validate examples/synthetic.json
 python -m justice_analysis audit examples/synthetic.json
+python -m justice_analysis sensitivity examples/synthetic.json --scenarios examples/weight-scenarios.json
 python -m justice_analysis report examples/synthetic.json
 python -m justice_analysis compare examples/synthetic.json --weights '{"accountability": 1, "peace": 1}'
 python -m unittest discover -s tests -v
 ```
+
+Sensitivity analysis compares named priority scenarios and reports a stable winner only if the same remedy wins every supplied scenario. This is not exhaustive sensitivity coverage. Markdown reports include source and passage locators alongside claims and competing interpretations.
 
 Optional installation: `pip install -e .`, then use `justice-analysis` instead of `python -m justice_analysis`.
 

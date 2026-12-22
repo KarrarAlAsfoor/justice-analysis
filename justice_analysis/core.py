@@ -120,11 +120,37 @@ def compare(case, weights):
     return {'status': 'conditional_robust_winner' if winners else 'no_robust_winner', 'winner': winners[0] if winners else None, 'intervals': intervals, 'weights': active, 'note': 'Conditional on supplied scales, weights and bounds. Utilities are not probabilities, facts, or verdicts.'}
 
 
+def sensitivity(case, scenarios):
+    """Evaluate named weight scenarios; coverage is limited to supplied scenarios."""
+    validate(case)
+    require(isinstance(scenarios, dict) and bool(scenarios), 'provide named weight scenarios')
+    require(all(isinstance(name, str) and name.strip() for name in scenarios), 'scenario names must be nonempty strings')
+    results = {name: compare(case, weights) for name, weights in scenarios.items()}
+    winners = {result.get('winner') for result in results.values()}
+    stable = len(winners) == 1 and None not in winners
+    return {
+        'case_id': case['id'],
+        'status': 'stable_across_supplied_scenarios' if stable else 'not_stable_across_supplied_scenarios',
+        'winner': next(iter(winners)) if stable else None,
+        'scenarios': results,
+        'note': 'Named scenarios are analyst choices, not a probability distribution or exhaustive coverage of possible values.'
+    }
+
+
 def report(case):
     review = audit(case)
-    lines = [f'# {case["title"]}', '', case['question'], '', '## Evidence review', '']
+    sources = {source['id']: source for source in case.get('sources', [])}
+    lines = [f'# {case["title"]}', '', case['question'], '', 'Claim status is an analyst annotation, not an engine verdict.', '', '## Evidence review', '']
     for claim in case.get('claims', []):
         lines.append(f'- {claim["id"]} [{claim["status"]}]: {claim["text"]}')
+        for entry in claim.get('evidence', []):
+            source = sources[entry['source_id']]
+            lines.append(f'  - {entry["relation"]}: {source["id"]}, {source["title"]}; {source["locator"]}; passage: {entry["passage_locator"]}; source family: {source["independence_group"]}')
+    lines.extend(['', '## Competing interpretations', ''])
+    for item in case.get('interpretations', []):
+        lines.append(f'- {item["id"]}: {item["description"]} (claims: {", ".join(item.get("claim_ids", [])) or "none linked"})')
+    lines.extend(['', '## Proposed remedies', ''])
+    lines.extend(f'- {item["id"]}: {item["description"]}' for item in case.get('remedies', []))
     lines.extend(['', '## Review flags', ''])
     lines.extend(f'- {f["claim_id"]}: {f["flag"]}' for f in review['findings'])
     lines.extend(['', '## Open questions', ''])

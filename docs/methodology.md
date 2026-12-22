@@ -12,6 +12,8 @@ Users explicitly supply criterion weights and outcome intervals on defined 0..1 
 
 These intervals are not confidence intervals. The model assumes additive preferences and can miss interactions. Do not mix incompatible scales. Ethical and legal constraints must be reviewed before a remedy is admitted; they cannot be bought off through higher utility. The current engine does not enforce those constraints automatically.
 
+Use `python -m justice_analysis sensitivity examples/synthetic.json --scenarios examples/weight-scenarios.json` to compare named weight scenarios. A stable result requires the same conditional robust winner in every supplied scenario; abstention or overlap in any scenario prevents that designation. Scenario counts are not probabilities. This implementation varies weights, not outcome bounds.
+
 Repeat comparison under alternative plausible weights and bounds before interpreting results. A result robust under one weight vector is not robust across all reasonable value systems. No population-based calibration is claimed.
 
 ## Bias review
