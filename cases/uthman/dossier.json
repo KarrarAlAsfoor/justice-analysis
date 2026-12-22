@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "uthman-656-pilot",
+  "title": "فتنة دم عثمان: accountability and civil peace",
+  "question": "Which responses could plausibly advance accountability while reducing civil-war risk, given contemporary knowledge and capacity?",
+  "sources": [
+    {
+      "id": "oxford-ali",
+      "title": "Momen and Ghaemmaghami, Ali Ibn Abi Talib (2011), public introduction only",
+      "locator": "https://academic.oup.com/reference/62361/reference-article-abstract/554579518",
+      "independence_group": "oxford-ali-review"
+    },
+    {
+      "id": "oxford-umayyad",
+      "title": "Andrew Marsham, Umayyad History (2024), public introduction only",
+      "locator": "https://academic.oup.com/reference/62384/reference-article-abstract/555074743",
+      "independence_group": "oxford-umayyad-review"
+    }
+  ],
+  "claims": [
+    {
+      "id": "chronology",
+      "text": "Uthman was killed in 656; Ali subsequently became caliph.",
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "oxford-ali",
+          "relation": "supports",
+          "passage_locator": "Introduction, paragraph beginning The majority"
+        }
+      ]
+    },
+    {
+      "id": "continuity",
+      "text": "The conflict was followed by Umayyad imperial rule rather than the immediate disappearance of the empire.",
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "oxford-umayyad",
+          "relation": "supports",
+          "passage_locator": "Introduction, paragraphs 1-3"
+        }
+      ]
+    },
+    {
+      "id": "source-limits",
+      "text": "Much surviving literary evidence for the Umayyad era is later and requires source criticism.",
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "oxford-umayyad",
+          "relation": "supports",
+          "passage_locator": "Introduction, paragraph beginning Since the revisionist scholarship"
+        }
+      ]
+    },
+    {
+      "id": "perpetrators",
+      "text": "Individual culpability and command responsibility can be established.",
+      "status": "unresolved",
+      "evidence": []
+    },
+    {
+      "id": "feasibility",
+      "text": "A credible independent adjudication mechanism was feasible in 656.",
+      "status": "unresolved",
+      "evidence": []
+    },
+    {
+      "id": "counterfactual",
+      "text": "A particular remedy would have prevented civil war.",
+      "status": "unresolved",
+      "evidence": []
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "accountability",
+      "description": "Accountability demands may have been a central driver; requires primary-source examination.",
+      "claim_ids": [
+        "perpetrators"
+      ]
+    },
+    {
+      "id": "authority",
+      "description": "Contested succession and enforcement capacity may have constrained accountability; requires primary-source examination.",
+      "claim_ids": [
+        "feasibility"
+      ]
+    }
+  ],
+  "remedies": [
+    {
+      "id": "immediate",
+      "description": "Historical scenario: immediate individual proceedings; feasibility and safeguards unestablished.",
+      "outcomes": {}
+    },
+    {
+      "id": "sequenced",
+      "description": "Historical scenario: evidence preservation and negotiated adjudication before individual proceedings; feasibility unestablished.",
+      "outcomes": {}
+    }
+  ],
+  "open_questions": [
+    "Which independent early accounts identify perpetrators, and where do they disagree?",
+    "What authority and enforcement capacity existed at each decision point?",
+    "Which passages support or contradict competing explanations?",
+    "Define success separately: civilian protection, accountability, succession legitimacy, political unity.",
+    "What evidence could distinguish counterfactual remedies without invented probabilities?"
+  ]
+}
