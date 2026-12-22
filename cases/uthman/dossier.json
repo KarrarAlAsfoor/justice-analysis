@@ -15,6 +15,12 @@
       "title": "Andrew Marsham, Umayyad History (2024), public introduction only",
       "locator": "https://academic.oup.com/reference/62384/reference-article-abstract/555074743",
       "independence_group": "oxford-umayyad-review"
+    },
+    {
+      "id": "hawting-tabari17-foreword",
+      "title": "G. R. Hawting, translator foreword to al-Tabari XVII (SUNY, 1996), preview only",
+      "locator": "https://api.pageplace.de/preview/DT0400.9781438406206_A40633877/preview-9781438406206_A40633877.pdf",
+      "independence_group": "hawting-tabari17-editorial"
     }
   ],
   "claims": [
@@ -71,6 +77,18 @@
       "text": "A particular remedy would have prevented civil war.",
       "status": "unresolved",
       "evidence": []
+    },
+    {
+      "id": "transmission-limits",
+      "text": "Hawting cautions that a reported transmission chain does not establish an unchanged account or secure original attribution.",
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "hawting-tabari17-foreword",
+          "relation": "supports",
+          "passage_locator": "Translator foreword, printed p. xvi, PDF page 19, first paragraph"
+        }
+      ]
     }
   ],
   "interpretations": [
@@ -106,6 +124,7 @@
     "What authority and enforcement capacity existed at each decision point?",
     "Which passages support or contradict competing explanations?",
     "Define success separately: civilian protection, accountability, succession legitimacy, political unity.",
-    "What evidence could distinguish counterfactual remedies without invented probabilities?"
+    "What evidence could distinguish counterfactual remedies without invented probabilities?",
+    "Acquire actual narrative passages: the inspected foreword is modern editorial analysis, not a primary eyewitness account."
   ]
 }

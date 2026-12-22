@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "source_id": "hawting-tabari17-foreword",
+      "kind": "modern_editorial_analysis",
+      "access": "28-page publisher preview; inspected foreword only",
+      "primary_narrative_verified": false,
+      "publication_year": 1996,
+      "inspected_locations": [
+        "printed xi-xii: background summary",
+        "printed xv: chronology and interpretation limits",
+        "printed xvi: transmission-chain limitations"
+      ],
+      "dependency_review": "Editorial synthesis of earlier accounts; do not treat as an independent eyewitness. Actual report chains not yet extracted."
+    }
+  ],
+  "acquisition_queue": [
+    {
+      "work": "al-Tabari, volume XV, The Crisis of the Early Caliphate",
+      "status": "edition_and_passages_not_verified",
+      "task": "Locate accounts concerning Uthman, verify edition, extract passage locators and transmission chains."
+    },
+    {
+      "work": "al-Baladhuri, Ansab al-ashraf",
+      "status": "edition_and_passages_not_verified",
+      "task": "Identify relevant edition and Uthman passages; check shared transmitters before claiming corroboration."
+    }
+  ]
+}
