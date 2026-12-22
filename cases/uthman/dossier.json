@@ -21,6 +21,24 @@
       "title": "G. R. Hawting, translator foreword to al-Tabari XVII (SUNY, 1996), preview only",
       "locator": "https://api.pageplace.de/preview/DT0400.9781438406206_A40633877/preview-9781438406206_A40633877.pdf",
       "independence_group": "hawting-tabari17-editorial"
+    },
+    {
+      "id": "baladhuri-560",
+      "title": "al-Baladhuri, Ansab al-ashraf, Ihsan Abbas / al-Alami, vol. 5, p. 560",
+      "locator": "https://ablibrary.net/book_content/b/10900/566",
+      "independence_group": "baladhuri-unresolved-transmission"
+    },
+    {
+      "id": "baladhuri-574",
+      "title": "Same edition, vol. 5, p. 574, report 1470",
+      "locator": "https://ablibrary.net/book_content/b/10900/580",
+      "independence_group": "baladhuri-unresolved-transmission"
+    },
+    {
+      "id": "tabari-448",
+      "title": "al-Tabari, Dar al-Maarif edition as labelled by host, vol. 4, p. 448",
+      "locator": "https://ablibrary.net/book_content/b/18154/448?lang=ar",
+      "independence_group": "tabari-sayf-transmission"
     }
   ],
   "claims": [
@@ -89,6 +107,35 @@
           "passage_locator": "Translator foreword, printed p. xvi, PDF page 19, first paragraph"
         }
       ]
+    },
+    {
+      "id": "muhammad-direct-participation",
+      "text": "Muhammad ibn Abi Bakr physically participated in the killing (historical allegation, not an established finding).",
+      "status": "disputed",
+      "evidence": [
+        {
+          "source_id": "baladhuri-560",
+          "relation": "contradicts",
+          "passage_locator": "p. 560, paragraph beginning wa-jaa Ali ila imraat Uthman: reported denial of killing or restraining, alongside allegation of facilitating entry"
+        },
+        {
+          "source_id": "baladhuri-574",
+          "relation": "supports",
+          "passage_locator": "p. 574, report 1470, attributed to al-Waqidi; account continues onto next page, not yet inspected"
+        }
+      ]
+    },
+    {
+      "id": "tabari-political-narrative",
+      "text": "The inspected al-Tabari passage transmits a narrative of disputed succession and mobilization after the killing; this establishes a textual account, not its authenticity.",
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "tabari-448",
+          "relation": "supports",
+          "passage_locator": "p. 448, report beginning kataba ilayya al-Sari, an Shuayb, an Sayf, an Muhammad wa-Talha"
+        }
+      ]
     }
   ],
   "interpretations": [
@@ -125,6 +172,10 @@
     "Which passages support or contradict competing explanations?",
     "Define success separately: civilian protection, accountability, succession legitimacy, political unity.",
     "What evidence could distinguish counterfactual remedies without invented probabilities?",
-    "Acquire actual narrative passages: the inspected foreword is modern editorial analysis, not a primary eyewitness account."
+    "Acquire actual narrative passages: the inspected foreword is modern editorial analysis, not a primary eyewitness account.",
+    "Inspect preceding pages to identify the chain for the p. 560 narrative; do not attach report 1420 or 1421 chains to the preceding paragraph.",
+    "Compare transcriptions with page images and establish edition publication details.",
+    "Trace the al-Waqidi attribution and full chain behind report 1470; follow the continuation.",
+    "Investigate the al-Sari / Shuayb / Sayf / Muhammad and Talha chain without assuming reliability or independence."
   ]
 }

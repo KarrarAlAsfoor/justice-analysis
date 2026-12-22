@@ -13,6 +13,33 @@
         "printed xvi: transmission-chain limitations"
       ],
       "dependency_review": "Editorial synthesis of earlier accounts; do not treat as an independent eyewitness. Actual report chains not yet extracted."
+    },
+    {
+      "source_id": "baladhuri-560",
+      "kind": "medieval_compilation_digital_transcription",
+      "access": "Visible Arabic page inspected; scan not collated",
+      "primary_narrative_verified": false,
+      "narrative_transcription_inspected": true,
+      "locator": "https://ablibrary.net/book_content/b/10900/566",
+      "dependency_review": "Report-level independence and reliability unresolved; neither eyewitness authenticity nor scan accuracy established."
+    },
+    {
+      "source_id": "baladhuri-574",
+      "kind": "medieval_compilation_digital_transcription",
+      "access": "Visible Arabic page inspected; scan not collated",
+      "primary_narrative_verified": false,
+      "narrative_transcription_inspected": true,
+      "locator": "https://ablibrary.net/book_content/b/10900/580",
+      "dependency_review": "Report-level independence and reliability unresolved; neither eyewitness authenticity nor scan accuracy established."
+    },
+    {
+      "source_id": "tabari-448",
+      "kind": "medieval_compilation_digital_transcription",
+      "access": "Visible Arabic page inspected; scan not collated",
+      "primary_narrative_verified": false,
+      "narrative_transcription_inspected": true,
+      "locator": "https://ablibrary.net/book_content/b/18154/448?lang=ar",
+      "dependency_review": "Report-level independence and reliability unresolved; neither eyewitness authenticity nor scan accuracy established."
     }
   ],
   "acquisition_queue": [
@@ -25,6 +52,11 @@
       "work": "al-Baladhuri, Ansab al-ashraf",
       "status": "edition_and_passages_not_verified",
       "task": "Identify relevant edition and Uthman passages; check shared transmitters before claiming corroboration."
+    },
+    {
+      "work": "Inspected Arabic transcriptions",
+      "status": "passages_located_scan_collation_pending",
+      "task": "Collate scans, preceding chains, continuation pages and parallel reports."
     }
   ]
 }
