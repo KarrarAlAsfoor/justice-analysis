@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "synthetic-001",
+  "title": "Synthetic archive dispute",
+  "question": "What evidence is missing, and which remedy remains defensible?",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Fictional witness record",
+      "locator": "synthetic:record-1",
+      "independence_group": "witness-a"
+    },
+    {
+      "id": "s2",
+      "title": "Fictional independent log",
+      "locator": "synthetic:log-1",
+      "independence_group": "log-b"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The archive was inaccessible on the disputed day.",
+      "status": "disputed",
+      "evidence": [
+        {
+          "source_id": "s1",
+          "relation": "supports",
+          "passage_locator": "paragraph 1"
+        },
+        {
+          "source_id": "s2",
+          "relation": "contradicts",
+          "passage_locator": "row 4"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The access restriction was intentional.",
+      "status": "unresolved",
+      "evidence": []
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "h1",
+      "description": "Intentional restriction",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "h2",
+      "description": "Administrative failure or incorrect records",
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "remedies": [
+    {
+      "id": "review",
+      "description": "Independent review and provisional access",
+      "outcomes": {
+        "accountability": {
+          "range": [
+            0.5,
+            0.8
+          ],
+          "basis": "assumption",
+          "rationale": "Invented demonstration bounds, not empirical estimates; higher is preferable on a hypothetical 0..1 scale."
+        },
+        "peace": {
+          "range": [
+            0.6,
+            0.9
+          ],
+          "basis": "assumption",
+          "rationale": "Invented demonstration bounds, not empirical estimates; higher is preferable on a hypothetical 0..1 scale."
+        }
+      }
+    },
+    {
+      "id": "sanction",
+      "description": "Immediate sanction",
+      "outcomes": {
+        "accountability": {
+          "range": [
+            0.4,
+            0.9
+          ],
+          "basis": "assumption",
+          "rationale": "Invented demonstration bounds, not empirical estimates; higher is preferable on a hypothetical 0..1 scale."
+        },
+        "peace": {
+          "range": [
+            0.1,
+            0.7
+          ],
+          "basis": "assumption",
+          "rationale": "Invented demonstration bounds, not empirical estimates; higher is preferable on a hypothetical 0..1 scale."
+        }
+      }
+    }
+  ],
+  "open_questions": [
+    "Can an independent access record be recovered?",
+    "Would that record change the remedy?"
+  ]
+}
